@@ -2,6 +2,11 @@ const _ = require('underscore');
 
 let stack = [];
 
+// Returnerar true om stacken är tom, annars false
+exports.isEmpty = function () {
+    return stack.length === 0;
+};
+
 // Lägger elementet övest i stacken
 exports.push = function (x) {
     stack.push(x);
