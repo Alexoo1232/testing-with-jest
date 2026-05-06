@@ -25,6 +25,27 @@ test('The stack should be empty in the beginning', async () => {
     expect(stack).toEqual("n/a");
 });
 
+test('Popping the last item should reset the display to n/a', async () => {
+    await driver.get(fileUnderTest);
+
+    const pushButton = await driver.findElement(By.id('push'));
+    await pushButton.click();
+
+    const prompt = await driver.switchTo().alert();
+    await prompt.sendKeys('Apple');
+    await prompt.accept();
+
+    expect(await driver.findElement(By.id('top_of_stack')).getText()).toEqual('Apple');
+
+    const popButton = await driver.findElement(By.id('pop'));
+    await popButton.click();
+
+    const popAlert = await driver.switchTo().alert();
+    await popAlert.accept();
+
+    expect(await driver.findElement(By.id('top_of_stack')).getText()).toEqual('n/a');
+});
+
 describe('Clicking "Pusha till stacken"', () => {
     it('should open a prompt box', async () => {
         let push = await driver.findElement(By.id('push'));

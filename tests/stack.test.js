@@ -17,3 +17,13 @@ test('peek on stack with two or more elements returns the top element', () => {
     expect(stack.peek()).toBeDefined();
     expect(stack.peek()).toBe(42);
 });
+
+test('isEmpty returns true only when stack has no elements', () => {
+    while (stack.pop() !== undefined) {}
+
+    expect(stack.isEmpty()).toBe(true);
+
+    stack.push('one item');
+
+    expect(stack.isEmpty()).toBe(false);
+});
