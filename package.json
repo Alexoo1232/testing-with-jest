@@ -1,0 +1,26 @@
+{
+  "name": "testing-with-jest",
+  "version": "1.0.0",
+  "description": "Assignment 5 stack project",
+  "main": "src/index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexoo1232/testing-with-jest.git"
+  },
+  "keywords": [
+    "press",
+    "Enter"
+  ],
+  "author": "Aleksander Augustyniak",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Alexoo1232/testing-with-jest/issues"
+  },
+  "homepage": "https://github.com/Alexoo1232/testing-with-jest#readme"
+}
